@@ -8,4 +8,4 @@ To ensure that my code is functional and secure, I believe it is important to fo
 
 When interpreting user needs I start by reviewing the requirements given by the customer and work to understand how the application should function. I then break down the requirements into smaller components that can be implemented and tested individually. An example of this, the contact service required phone numbers to contain exactly 10 digits, while the appointment service required appointments to have valid dates that were not in the past. I incorporated these requirements by creating validation methods and writing JUnit tests to verify that the services handled both invalid and valid inputs correctly.
 
-# 
+# How do I approach designing software?
